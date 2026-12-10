@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<title>Lange Pam · Llaveros tejidos a crochet</title>
+<meta name="claude:search" content="Tienda prototipo de Lange Pam: llaveros kawaii tejidos a crochet con trapillo ecológico de ropa reciclada. Se explora un catálogo por secciones (flores, animalitos, frutas, dulces, estrellitas), se personaliza cada llavero con precio en tiempo real y se simula un pedido con carrito y pago. Estética pastel verde, rosado y lila con galería de fotos, parecida a una tienda artesanal tipo Etsy.">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<!-- CARPETAS: crea junto a este archivo "imagenes/" (carrusel del home: carrusel-1.jpg, carrusel-2.jpg, carrusel-3.jpg)
+     y "img/" (fotos de cada llavero; los nombres están en la lista FOTOS del script). -->
+<header class="top">
+ <a class="brand" href="#inicio"><!-- PON AQUÍ TU LOGO REAL: guarda tu archivo como img/logo-lange-pam.png (tamaño, bordes y sombra se ajustan en la clase .logo-img del CSS) -->
+ <img class="logo-img" src="img/publi langpam.png" alt="Logo Lange Pam" onerror="this.style.display='none'"><span class="brand-name">Lange Pam</span></a>
+ <nav aria-label="Principal">
+  <a href="#inicio">Inicio</a>
+  <a href="#catalogo" data-f="all">Catálogo</a>
+  <a href="#catalogo" data-f="flor">Floristería</a>
+  <a href="#catalogo" data-f="ani">Animalitos</a>
+  <a href="#catalogo" data-f="fru">Frutas</a>
+  <a href="#catalogo" data-f="dul">Dulces</a>
+  <a href="#catalogo" data-f="est">Estrellitas</a>
+  <a href="#eco">Historia Eco</a>
+ </nav>
+ <button class="btn sm" data-open>🛍️ Carrito <span id="cnt">0</span></button>
+</header>
+<main>
+<section id="inicio" class="hero">
+ <div>
+  <h1>Llaveros tejidos con ropa que merece una segunda vida</h1>
+  <p>Somos Lange Pam. Tejemos a crochet llaveros chiquitos con trapillo ecológico, hecho de prendas recicladas que ya cumplieron su ciclo. Elige tu favorito, ponle tu toque personal y llévatelo a casa.</p>
+  <div class="acts"><a class="btn" href="#catalogo" data-f="all">Ver el catálogo</a><a class="btn ghost" href="#eco">Nuestra historia</a></div>
+ </div>
+ <div class="hwrap" aria-label="Galería de Lange Pam">
+  <div class="hview"><div class="htrack" id="htrack">
+   <!-- ===== CARRUSEL DEL HOME =====
+        Guarda tus fotos en la carpeta "imagenes" junto a este archivo.
+        Para agregar más fotos, copia y pega un bloque <div class="hslide">. -->
+   <div class="hslide"><span>📷 Foto 1<small>imagenes/carrusel-1.jpg</small></span><!-- PON AQUÍ TU IMAGEN 1 --><img src="imagenes/florcarrusel.jpeg" alt="Llaveros Lange Pam, foto 1" onerror="this.remove()"></div>
+   <div class="hslide"><span>📷 Foto 2<small>imagenes/carrusel-2.jpg</small></span><!-- PON AQUÍ TU IMAGEN 2 --><img src="imagenes/corazoncarrusel.jpeg" alt="Llaveros Lange Pam, foto 2" onerror="this.remove()"></div>
+   <div class="hslide"><span>📷 Foto 3<small>imagenes/carrusel-3.jpg</small></span><!-- PON AQUÍ TU IMAGEN 3 --><img src="imagenes/moñitoscarrusel.jpeg" alt="Llaveros Lange Pam, foto 3" onerror="this.remove()"></div>
+  </div></div>
+  <div class="cnav"><button class="btn ghost sm" data-hnav="-1" aria-label="Foto anterior">‹</button><div id="hdots"></div><button class="btn ghost sm" data-hnav="1" aria-label="Foto siguiente">›</button></div>
+ </div>
+</section>
+
+<section class="car" aria-label="Tejidos destacados">
+ <h2>Tejidos destacados</h2>
+ <div class="slide" id="slide" aria-live="polite"></div>
+ <div class="cnav"><button class="btn ghost sm" data-nav="-1" aria-label="Anterior">‹</button><div id="dots"></div><button class="btn ghost sm" data-nav="1" aria-label="Siguiente">›</button></div>
+</section>
+
+<section id="catalogo" class="wrap">
+ <h2>Catálogo por secciones</h2>
+ <p>Cada sección tiene su propio rinconcito. Elige una o mira todas.</p>
+ <div id="chips" class="chips"></div>
+ <div id="secs"></div>
+</section>
+
+<section id="eco" class="wrap eco">
+ <h2>Nuestra historia eco</h2>
+ <p>Una camiseta que ya no usas puede volver como un llavero. Así sucede la magia:</p>
+ <div class="steps">
+  <div><b>👕</b><h3>Rescatamos ropa</h3>Recibimos prendas de algodón y tela suave que ya cumplieron su ciclo y no tenían otro destino.</div>
+  <div><b>✂️</b><h3>Cortamos el trapillo</h3>Las prendas se cortan en una tira larga y continua que se enrolla como un ovillo.</div>
+  <div><b>🧶</b><h3>Tejemos a crochet</h3>Cada puntada se hace a mano, con paciencia, hasta que aparece un animalito, una flor o una fruta.</div>
+  <div><b>🔑</b><h3>Llega a tu llavero</h3>Un textil que iba a desecharse empieza una segunda vida contigo.</div>
+ </div>
+ <p>Dar una segunda vida a los textiles reduce los residuos que terminan en la basura y evita fabricar material nuevo para cada pieza. Además, cada llavero es único, porque cada tela tiene su propia historia y sus propios colores.</p>
+</section>
+</main>
+<footer>Lange Pam · Prototipo de tienda · No se realizan cobros reales 🐰</footer>
+
+<div class="ov" id="ov-d"><div class="mod" id="md" role="dialog" aria-modal="true" aria-label="Detalles del llavero"></div></div>
+<div class="ov" id="ov-c"><div class="mod" id="mc" role="dialog" aria-modal="true" aria-label="Carrito"></div></div>
+<div class="toast" id="toast" role="status"></div>
+
+<script src="js/app.js"></script>
+</body>
+</html>
