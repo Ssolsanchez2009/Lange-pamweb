@@ -1,0 +1,3 @@
+Aquí van las fotos de los llaveros y tu logo.
+Logo: logo-lange-pam.png
+Productos: los nombres están en la lista FOTOS de js/app.js (ej. flor-rosita.jpg, animalito-perrito.jpg...)
